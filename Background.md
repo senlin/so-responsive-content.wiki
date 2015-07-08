@@ -6,9 +6,9 @@ Personally I find it nice that a tablet version and a desktop version look more 
 
 Currently theme developers still tend to work from big to small instead of embracing the [Mobile First](http://www.lukew.com/ff/entry.asp?933) approach.
 
-On [my own website](http://senlinonline.com), which I built with [Foundation 4](http://foundation.zurb.com), I show a lot less content on small screens than I do on "the big screen". Foundation 4 has very useful classes built in to "conditionally" show content depending on the width of the browser window.
+On [my own website](http://senlinonline.com), which I built with [Foundation](http://foundation.zurb.com), I show a lot less content on small screens than I do on "the big screen". Foundation has very useful classes built in to "conditionally" show content depending on the width of the browser window.
 
-Naturally not everyone can build his or her website on Foundation, so that is the reason that I have developed the SO Responsive Content plugin. I have taken similar classes as Foundation 4 has, but simplified things a little bit:
+Naturally not everyone can build his or her website on Foundation, so that is the reason that I have developed the SO Responsive Content plugin. I have taken similar classes as Foundation has, but simplified things a little bit:
 
 * show/hide for small (up to 768px)
 * show/hide for medium (between 768px and 1280px)
